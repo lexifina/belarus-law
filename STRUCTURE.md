@@ -22,5 +22,6 @@ Commits: one per edition, dated 12:00 Europe/Minsk on the day the edition applie
 authored by the act itself. Trailers: `Kind`, `In-force`, `In-force-basis`, `Source`, `Act-path`, `Edition`,
 `Amending-act`. Editions that change no word of the text get no commit. Future editions are left out until in force.
 Acts are appended one after another, so commit dates are in order within an act, not across the whole log.
+Sources also used: the official-publication PDFs on pravo.by (portal per-act PDF; the printed Национальный реестр issue before 2012), text layer only (`Text-source: publisher PDF text layer`), and for some 1990s laws the levonevski.net copy (state of November 2013; trailer `Source-copy`). Where an act first came in as its current text only and its original edition was added later, the act's history is: current text, original text, current text again (trailer `Restated:`); read such an act's editions in `In-force` order.
 
 corpus.json: `"corpus": "by/national/acts"`.

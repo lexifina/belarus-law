@@ -12,6 +12,7 @@ Names are transliterated Russian, the language people search Belarusian law in.
   28 октября 2008 г. № 433-З), with `preambula.md` where there is one.
 - `dekrety/<year>/<adopted>-<number>/`, `ukazy/<year>/<adopted>-<number>/`: decrees and edicts of the President in
   force. An act with no articles is one file, `tekst.md`.
+- `postanovleniya/<year>/<adopted>-<number>/`: resolutions (постановления) of the Council of Ministers in force, same layout (`tekst.md` or one file per article).
 - Order of the build: the Constitution, the codes, then laws, decrees and edicts in force as ETALON-ONLINE lists them.
 
 Each file: `# Статья N` on the first line, the article title on the second, then one paragraph per line.

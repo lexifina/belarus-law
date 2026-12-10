@@ -9,7 +9,7 @@ request at a time, 5 seconds apart, backing off on 429/5xx and stopping on 403.
 
 `tools/build_etalon.py` fetches every edition, keeps the article text (headings, table of contents, editorial notes and
 the signature are dropped), and appends one commit per edition with `git fast-import`. No model writes or alters legal
-text; the code is deterministic. The scripts were written by Claude Code under Lexifina's direction.
+text; the code is deterministic. The scripts were written by an AI model under Lexifina's direction.
 
 Held back: future editions (not yet in force). No OCR: every text is HTML.
 
